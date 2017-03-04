@@ -4,6 +4,7 @@
    * [Installation](#installation)
       * [Dependency](#dependency)
       * [Configuration](#configuration)
+   * [Downloads](#downloads)   
    * [License](#license)
 
 ## Introduction
@@ -65,6 +66,13 @@ Spring config:
 ApplicationContext context = new ClassPathXmlApplicationContext("application-context.xml");
 RuleConfiguration ruleConfiguration = context.getBean(RuleConfiguration.class);
 ```
+
+## Downloads
+
+| File        | Description   |
+| ----------- |---------------|
+| <a href="https://github.com/dvare/dvare-framework/releases/download/V1.4/V1.4.binary.zip">1.4.binary.zip</a> | Dvare framework 1.4 binary including javadocs and source|
+| <a href="https://github.com/dvare/dvare-framework/archive/V1.4.zip">1.4.source.zip</a> |Dvare framework 1.4 javadocs and source ) |
 
 ## License
 Dvare Framework  is released under the [![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](http://opensource.org/licenses/MIT).
