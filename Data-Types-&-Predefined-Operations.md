@@ -27,4 +27,5 @@ The dare framework defines a number of operations on the data types. Following i
 | 2     | IntegerType     | toString()              |                       |
 | 3     | FloatType       | toString(), toInteger() |                       |
 | 4     | BooleanType     | toString()              |                       |  
-| 6     | DateType        | toString()              |                       |
+| 6     | DateType        | toString(), getYears(), addDays(P), addMonths(P), addYears(P)|P = Integer Literal |
+| 6     | DateTimeType    | toString()              |                       |
