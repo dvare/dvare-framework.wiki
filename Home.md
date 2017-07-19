@@ -71,8 +71,8 @@ RuleConfiguration ruleConfiguration = context.getBean(RuleConfiguration.class);
 
 | File        | Description   |
 | ----------- |---------------|
-| <a href="https://github.com/dvare/dvare-framework/releases/download/V1.4/V1.4.binary.zip">1.4.binary.zip</a> | Dvare framework 1.4 binary including javadocs and source|
-| <a href="https://github.com/dvare/dvare-framework/archive/V1.4.zip">1.4.source.zip</a> |Dvare framework 1.4 javadocs and source ) |
+| <a href="https://github.com/dvare/dvare-framework/releases/download/V2.1/V2.1.binary.zip">2.1.binary.zip</a> | Dvare framework 2.1 binary including javadocs and source|
+| <a href="https://github.com/dvare/dvare-framework/archive/V2.1.zip">2.1.source.zip</a> |Dvare framework 2.1 javadocs and source ) |
 
 ## License
 Dvare Framework  is released under the [![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](http://opensource.org/licenses/MIT).
