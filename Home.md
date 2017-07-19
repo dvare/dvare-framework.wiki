@@ -11,7 +11,7 @@
 
 ## Introduction
 
-The dvare-framework is a model-based java expression language designed to describe business logic in [Dvare Rule Engine](#). The dvare-framework contains set of predefined which helps non-technical background peoples to describe business logic in the real domain.
+The dvare-framework is a Java business rule expression language. The dvare-framework contains set of predefined which helps non-technical background peoples to describe business logic in the real domain.
 
 ## Installation
 
@@ -73,8 +73,10 @@ RuleConfiguration ruleConfiguration = context.getBean(RuleConfiguration.class);
 
 | File        | Description   |
 | ----------- |---------------|
-| <a href="https://github.com/dvare/dvare-framework/releases/download/V2.1/V2.1.binary.zip">2.1.binary.zip</a> | Dvare framework 2.1 binary including javadocs and source|
-| <a href="https://github.com/dvare/dvare-framework/archive/V2.1.zip">2.1.source.zip</a> |Dvare framework 2.1 javadocs and source ) |
+| <a href="https://github.com/dvare/dvare-framework/releases/download/V2.0/V2.0.binary.zip">2.0.binary.zip</a> | Dvare framework 2.0 binary, javadocs and source|
+| <a href="https://github.com/dvare/dvare-framework/archive/V2.0.zip">2.0.source.zip</a> |Dvare framework 2.0 javadocs and source |
+| <a href="https://github.com/dvare/dvare-framework/releases/download/V2.1/V2.1.binary.zip">2.1.binary.zip</a> | Dvare framework 2.1 binary, javadocs and source|
+| <a href="https://github.com/dvare/dvare-framework/archive/V2.1.zip">2.1.source.zip</a> |Dvare framework 2.1 javadocs and source |
 
 ## License
 Dvare Framework  is released under the [![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](http://opensource.org/licenses/MIT).
