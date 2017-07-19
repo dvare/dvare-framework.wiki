@@ -32,7 +32,7 @@ The artifact dvare-framework is published is a central repository. In order to u
         <dependency>
             <groupId>org.dvare</groupId>
             <artifactId>dvare-framework</artifactId>
-            <version>1.4</version>
+            <version>2.1</version>
         </dependency> 
 </dependencies>      
 ```
