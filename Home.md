@@ -6,6 +6,7 @@
       * [Configuration](#configuration)
 
    * [Data Types & Predefined Operations](https://github.com/dvare/dvare-framework/wiki/Data-Types-&-Predefined-Operations)
+   * [Operators](https://github.com/dvare/dvare-framework/wiki/Operators)
    * [Downloads](#downloads)   
    * [License](#license)
 
