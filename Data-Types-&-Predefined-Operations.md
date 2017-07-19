@@ -1,4 +1,4 @@
-## dvare framework - Data Types
+## Data Types
 
 The dvare framework has all common data types.  Following is the table giving details about all the data types available in the dvare framework.
 
@@ -16,3 +16,15 @@ The dvare framework has all common data types.  Following is the table giving de
 | 9     | IntegerListType | Java List of Integer values.                      | [10,  20]                 |
 | 9     | FloatListType   | Java List of Float values.                        | [10.10 , 20.00]           |
 | 9     | BooleanListType | Java List of Boolean values.                      | [true , false]            |
+
+## Predefined Operations
+
+The dare framework defines a number of operations on the data types. Following is the table giving details of the predefined operations on the data types. 
+
+| Sr.No | Name            | Predefined Operations | Note              |
+| ------|-----------      |-----------------------|-------------------|   
+| 1     | StringType      | toInteger(), toDate(), append(X), append(X),prepend(X), contains(X), startsWith(X), endsWith(X), substring(Q, P) |  X = String Literal, Q = Integer Literal [start from 1] , P = Integer Literal |
+| 2     | IntegerType     | toString()              |                       |
+| 3     | FloatType       | toString(), toInteger() |                       |
+| 4     | BooleanType     | toString()              |                       |  
+| 6     | DateType        | toString()              |                       |
