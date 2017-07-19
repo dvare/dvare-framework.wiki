@@ -4,6 +4,8 @@
    * [Installation](#installation)
       * [Dependency](#dependency)
       * [Configuration](#configuration)
+
+   * [Data Types & Predefined Operations](https://github.com/dvare/dvare-framework/wiki/Data-Types-&-Predefined-Operations)
    * [Downloads](#downloads)   
    * [License](#license)
 
