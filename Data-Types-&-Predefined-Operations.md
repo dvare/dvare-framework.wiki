@@ -12,9 +12,9 @@ The dvare framework has all common data types.  Following is the table giving de
 | 6     |[DateType](https://github.com/dvare/dvare-framework/blob/V2.1/src/main/java/org/dvare/expression/datatype/DateType.java)         | Java Time LocalDate.(dd-MM-yyyy) or (yyyy-MM-dd)  | 30-12-2011 or 2011-12-30  |
 | 7     |[DateTimeType](https://github.com/dvare/dvare-framework/blob/master/src/main/java/org/dvare/expression/datatype/DateTimeType.java)     | Java Time LocalDateTime. (dd-MM-yyyy-HH:mm:ss)    | 30-12-2011-13:55:40       |
 | 8     | [NullType](https://github.com/dvare/dvare-framework/blob/master/src/main/java/org/dvare/expression/datatype/NullType.java)        | Empty Value.                                      | null or NULL              |
-| 9     |[StringListType]()  | Java List of String values.                       | ['dvare' , 'framework']   |
-| 9     |[IntegerListType]() | Java List of Integer values.                      | [10,  20]                 |
-| 9     |[FloatListType]()   | Java List of Float values.                        | [10.10 , 20.00]           |
+| 9     |[StringListType](https://github.com/dvare/dvare-framework/blob/master/src/main/java/org/dvare/expression/datatype/StringListType.java)  | Java List of String values.                       | ['dvare' , 'framework']   |
+| 9     |[IntegerListType](https://github.com/dvare/dvare-framework/blob/master/src/main/java/org/dvare/expression/datatype/IntegerListType.java) | Java List of Integer values.                      | [10,  20]                 |
+| 9     |[FloatListType](https://github.com/dvare/dvare-framework/blob/master/src/main/java/org/dvare/expression/datatype/FloatListType.java)   | Java List of Float values.                        | [10.10 , 20.00]           |
 | 9     |[BooleanListType]() | Java List of Boolean values.                      | [true , false]            |
 
 ## Predefined Operations
@@ -23,7 +23,7 @@ The dare framework defines a number of operations on the data types. Following i
 
 | Sr.No | Name            | Predefined Operations | Note              |
 | ------|-----------      |-----------------------|-------------------|   
-| 1     | StringType      | toInteger(), toDate(), append(X), append(X),prepend(X), contains(X), startsWith(X), endsWith(X), substring(Q, P) |  X = String Literal, Q = Integer Literal [start from 1] , P = Integer Literal |
+| 1     | StringType      | length(), toInteger(), toDate(), append(X), append(X),prepend(X), contains(X), startsWith(X), endsWith(X), substring(Q, P) |  X = String Literal, Q = Integer Literal [start from 1] , P = Integer Literal |
 | 2     | IntegerType     | toString()              |                       |
 | 3     | FloatType       | toString(), toInteger() |                       |
 | 4     | BooleanType     | toString()              |                       |  
